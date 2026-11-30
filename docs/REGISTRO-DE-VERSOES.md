@@ -1,5 +1,14 @@
 # Urbana — registro de versões
 
+## 2.86 — 30/11/2026
+
+- **Endereço novo:** https://jogourbana.github.io/ (organização jogourbana; sem o usuário no endereço).
+- **README e LICENSE** no repositório público, gerados a cada publicação: o que é o jogo, como instalar e jogar sem
+  internet, privacidade e "todos os direitos reservados" (código, artes, fotos e textos), com as licenças de terceiros
+  (Phaser MIT, fontes OFL).
+- **Créditos:** nomes de exemplo ("EXEMPLO – …") não aparecem mais no jogo; categoria sem nome some. Mostra a frase de
+  privacidade e os direitos reservados.
+
 ## 2.85 — 30/11/2026
 
 - **Jogo instalável e sem internet (tablets Android/Chrome):** na primeira abertura com internet o jogo é guardado no

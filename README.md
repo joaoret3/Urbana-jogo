@@ -1,8 +1,28 @@
-# Urbana — jogo
+# Urbana
 
-Jogo educativo da Escola Municipal Carolina Maria de Jesus (Belo Horizonte).
-Esta pasta é a **versão dos alunos** (só o jogo, funciona sem internet) e é gerada automaticamente a partir do repositório de
-trabalho `Urbana`. Não edite aqui: as alterações seriam apagadas na próxima publicação.
+**Urbana** é um jogo educativo 2D sobre os grafites do bairro, feito pela **Escola Municipal Carolina Maria de Jesus**
+(Belo Horizonte/MG) com estudantes, professores e artistas da comunidade.
 
-Versão atual: 2.85. Para jogar: abra o endereço do GitHub Pages deste repositório, ou baixe os arquivos e abra o `index.html`.
-Fontes: Londrina Solid, Sedgwick Ave Display e Bungee (SIL OFL 1.1) — veja `assets/fontes/`.
+O jogador explora o bairro ilustrado, encontra os grafites catalogados na pesquisa de campo dos estudantes, lê as fichas
+de cada obra, responde quizzes, cumpre missões, coleciona artes no Black Book e pinta muros virtuais com produções
+dos alunos.
+
+## Como jogar
+
+- **No navegador:** https://jogourbana.github.io/
+- **Instalar no tablet ou celular (Android, Chrome):** abra o endereço com internet, espere aparecer
+  "Pronto: o jogo funciona sem internet" no canto do menu e toque em **Instalar o Urbana**
+  (ou menu ⋮ do Chrome → **Instalar app**). Depois, abra pelo ícone — funciona sem internet.
+- O progresso fica guardado **só no aparelho**. O jogo não tem contas, anúncios, compras nem envia dados.
+
+## Créditos
+
+Os créditos completos estão no próprio jogo, em **Menu → Créditos**.
+
+## Direitos
+
+© 2026 Escola Municipal Carolina Maria de Jesus e autores das obras. **Todos os direitos reservados** — veja
+[LICENSE](LICENSE). As artes, fotografias e textos pertencem aos seus autores e só podem ser usados para jogar.
+
+---
+Versão 2.86. Este repositório é gerado automaticamente a cada publicação; alterações feitas aqui são apagadas.
