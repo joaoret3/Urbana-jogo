@@ -157,6 +157,7 @@ URBANA_DADOS["npcs"] = {
       "id": "npc_07",
       "nome": "RISKO",
       "retrato": "assets/npcs/npc_07/retrato.webp",
+      "sem_interacao": true,
       "fala_chamada": "",
       "fala_inicial": "",
       "fala_andamento": "",

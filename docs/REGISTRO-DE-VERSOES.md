@@ -1,5 +1,10 @@
 # Urbana — registro de versões
 
+## 2.89 — 30/11/2026
+
+- RISKO (ao lado da van) agora só fala: mostra o balão, mas o botão A não abre conversa com ele — não atrapalha mais
+  abrir a Van do Spray. Editor: caixa "Só fala" em Personagens do bairro.
+
 ## 2.88 — 30/11/2026
 
 - Celular (iPhone): ao girar a tela ou a barra do navegador sumir, a área do jogo podia ficar maior que a tela e cortar o

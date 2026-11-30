@@ -25,4 +25,4 @@ Os créditos completos estão no próprio jogo, em **Menu → Créditos**.
 [LICENSE](LICENSE). As artes, fotografias e textos pertencem aos seus autores e só podem ser usados para jogar.
 
 ---
-Versão 2.88. Este repositório é gerado automaticamente a cada publicação; alterações feitas aqui são apagadas.
+Versão 2.89. Este repositório é gerado automaticamente a cada publicação; alterações feitas aqui são apagadas.
