@@ -10,9 +10,9 @@ PASTA DO PROFESSOR, GITHUB E SITE DOS ALUNOS (desde a versão 2.28)
   guardada no repositório privado Urbana do GitHub. Antes de editar: Fetch/Pull no GitHub Desktop;
   depois: Commit e Push.
 - A cada Push, o GitHub gera sozinho a versão dos alunos (sem editor, originais e cópias de
-  segurança) e publica em https://joaoret3.github.io/Urbana-jogo/ (veja docs/COMO-TRABALHAR-COM-GITHUB.md).
+  segurança) e publica em https://jogourbana.github.io/ (veja docs/COMO-TRABALHAR-COM-GITHUB.md).
 - Para computadores sem internet: a versão dos alunos também pode ser baixada do repositório
-  Urbana-jogo (botão Code > Download ZIP) e aberta com dois cliques no index.html.
+  jogourbana.github.io (botão Code > Download ZIP) e aberta com dois cliques no index.html.
 
 CONTA DE TESTE (desligada nesta pasta)
 - Em Novo Jogo, use o apelido TESTE: a partida começa no nível máximo com 9999 latas, para

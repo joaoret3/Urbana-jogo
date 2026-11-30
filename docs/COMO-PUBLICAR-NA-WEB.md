@@ -18,9 +18,9 @@ web** (um site). O jogo não precisa de servidor especial: basta um serviço que
 
 ## Como o jogo é publicado (desde a v2.28)
 
-O jogo dos alunos fica em **https://joaoret3.github.io/Urbana-jogo/** e é publicado **automaticamente**:
+O jogo dos alunos fica em **https://jogourbana.github.io/** e é publicado **automaticamente**:
 a cada **Push** no repositório Urbana (GitHub Desktop), o GitHub gera a versão dos alunos e envia para o
-repositório público Urbana-jogo; o site se atualiza em 1 a 3 minutos. Não é preciso enviar arquivos à mão.
+repositório público jogourbana.github.io; o site se atualiza em 1 a 3 minutos. Não é preciso enviar arquivos à mão.
 Passo a passo e solução de problemas: `COMO-TRABALHAR-COM-GITHUB.md` e `GUIA-GITHUB-PASSO-A-PASSO.md`.
 
 Se o site parecer não ter mudado, é o navegador mostrando a cópia antiga: aperte Ctrl+F5 (ou abra numa
