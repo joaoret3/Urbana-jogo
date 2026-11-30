@@ -7,7 +7,11 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#17141d">
 <title>Urbana</title>
-<link rel="icon" href="assets/ui/logo_urbana.webp">
+<!-- v2.85: ícone do jogo e app instalável (manifest + sw.js, só na versão publicada) -->
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icones/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/icones/favicon-48.png">
+<link rel="apple-touch-icon" href="assets/icones/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
 <script>
 /* v2.42: se o jogo não conseguir abrir, mostra o motivo em vez de uma tela preta (escrito do jeito mais
    simples possível, para funcionar até em navegadores bem antigos). */
@@ -78,7 +82,7 @@
 <script src="assets/mapa/mapa.js"></script>
 <script src="assets/mapa/detalhes.js"></script>
 <!-- Sistemas (regras e dados) -->
-<script src="src/jogo.min.js?v=2.84"></script>
+<script src="src/jogo.min.js?v=2.85"></script>
 
 
 

@@ -1,5 +1,14 @@
 # Urbana — registro de versões
 
+## 2.85 — 30/11/2026
+
+- **Jogo instalável e sem internet (tablets Android/Chrome):** na primeira abertura com internet o jogo é guardado no
+  aparelho (~42 MB). Depois abre pelo ícone na tela inicial, em tela cheia e deitado, mesmo sem internet. No canto do
+  menu: "Baixando o jogo para jogar sem internet… %" → "Pronto: o jogo funciona sem internet" e o botão
+  "Instalar o Urbana". Versões novas baixam sozinhas (só o que mudou) e entram quando o aluno está no menu.
+- **Ícone novo** (lata dourada com o triângulo) na aba do navegador e no app.
+- Na pasta do professor nada muda: o modo sem internet só liga na versão publicada (endereço https).
+
 ## 2.84 — 30/11/2026 (revisão para o lançamento)
 
 - **Jogo da memória:** no Difícil sem arte-prêmio (VANDALO) dois cartões ficavam sem lata (faltava uma cor). Corrigido.

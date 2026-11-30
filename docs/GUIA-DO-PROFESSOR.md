@@ -17,6 +17,21 @@
 Para jogar no celular ou tablet, o jogo precisa estar num endereço da web: veja
 `docs/COMO-PUBLICAR-NA-WEB.md`.
 
+### Instalar no tablet e jogar sem internet (v2.85 — Android com Chrome)
+
+1. Com o **Wi-Fi ligado**, abra no Chrome o endereço do jogo (GitHub Pages).
+2. No canto de cima do menu aparece "Baixando o jogo para jogar sem internet… %". Espere virar
+   **"Pronto: o jogo funciona sem internet"** (cerca de 40 MB; leva de 1 a 5 minutos, conforme o Wi-Fi).
+3. Toque em **"Instalar o Urbana"** (no mesmo canto). Se o botão não aparecer, use o menu do Chrome (⋮) →
+   **"Instalar app"** ou **"Adicionar à tela inicial"**.
+4. O ícone do Urbana aparece na tela inicial. A partir daí, abra **sempre pelo ícone**: funciona sem internet,
+   em tela cheia e deitado.
+5. **Atualizações:** quando houver versão nova e o tablet estiver com internet, ela é baixada sozinha e entra
+   quando o aluno estiver no menu. Só os arquivos que mudaram são baixados.
+6. O progresso fica no tablet. **Limpar os dados do Chrome ou desinstalar o app apaga as partidas** — antes,
+   use "Exportar partida" se quiser guardar.
+
+
 ## Primeiro uso em sala
 
 - Cada aluno clica em **Novo Jogo** e digita um **apelido** (não precisa do nome completo).
