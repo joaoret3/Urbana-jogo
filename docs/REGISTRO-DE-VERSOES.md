@@ -1,5 +1,17 @@
 # Urbana — registro de versões
 
+## 2.84 — 30/11/2026 (revisão para o lançamento)
+
+- **Jogo da memória:** no Difícil sem arte-prêmio (VANDALO) dois cartões ficavam sem lata (faltava uma cor). Corrigido.
+- **Missões:** todas testadas uma a uma. Textos corrigidos (006 "Catador de Moedas", 008 "pinte três muros"); missões
+  sem descrição mostram uma descrição automática; quiz fala em "moedas".
+- **"Goiânia"** saiu do título da aba, do menu e do rodapé.
+- **Leveza:** PNG/JPG/WAV que restavam viraram WebP/MP3; folhas de sprites recomprimidas (−9 MB); arquivos sem uso
+  apagados; o editor grava imagens novas em WebP. Tablets e celulares usam folhas de sprites com metade da resolução
+  (geradas na publicação), com 4x menos memória de vídeo.
+- **Testes:** novos testes de todos os mini-jogos e de todas as missões; o teste de robustez voltou a funcionar.
+- **docs/CHECKLIST-LANCAMENTO.md:** o que falta para o lançamento (conteúdo, economia, PWA, GitHub, direitos e LGPD).
+
 ## 2.83 — 27/11/2026
 
 - **Pintar muro dá XP:** cada grafite pintado num muro livre dá +10 XP (editor: Níveis, preços e recompensas →

@@ -45,7 +45,7 @@ URBANA_DADOS["jogo"] = {
     "nivel": "assets/audio/nivel.mp3",
     "descoberta": "assets/audio/descoberta.mp3",
     "missao": "assets/audio/missao.mp3",
-    "miau": "assets/audio/miau.wav"
+    "miau": "assets/audio/miau.mp3"
   },
   "categorias_arte": {
     "_leia": "A categoria indica a etapa do jogo em que a arte aparece. Não é uma nota para o trabalho do estudante.",

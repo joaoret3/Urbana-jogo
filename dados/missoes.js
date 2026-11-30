@@ -63,8 +63,8 @@ URBANA_DADOS["missoes"] = {
     },
     {
       "id": "missao_006",
-      "titulo": "Catador de Latas",
-      "descricao": "Colete dez latas de spray pelo bairro.",
+      "titulo": "Catador de Moedas",
+      "descricao": "Pegue dez moedas pelo bairro.",
       "tipo": "coletar_latas",
       "meta": 10,
       "recompensa": {
@@ -85,8 +85,8 @@ URBANA_DADOS["missoes"] = {
     },
     {
       "id": "missao_008",
-      "titulo": "Muros da alexandra. ",
-      "descricao": "A Alexandra quer ver o bairro mais colorido: pinte dois muros livres.",
+      "titulo": "Muros da Alexandra",
+      "descricao": "A Alexandra quer ver o bairro mais colorido: pinte três muros livres.",
       "tipo": "pintar_muros",
       "meta": 3,
       "personagem": "npc_alexandra",

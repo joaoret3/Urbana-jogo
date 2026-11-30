@@ -162,7 +162,7 @@ URBANA_DADOS["npcs"] = {
       "fala_andamento": "",
       "fala_concluida": "",
       "sprite": {
-        "arquivo": "assets/npcs/npc_07/sprite.png",
+        "arquivo": "assets/npcs/npc_07/sprite.webp",
         "largura_quadro": 192,
         "altura_quadro": 192,
         "linha_parado": 1,
@@ -183,7 +183,7 @@ URBANA_DADOS["npcs"] = {
       "fala_andamento": "",
       "fala_concluida": "",
       "sprite": {
-        "arquivo": "assets/npcs/npc_08/sprite.png",
+        "arquivo": "assets/npcs/npc_08/sprite.webp",
         "largura_quadro": 192,
         "altura_quadro": 192,
         "linha_parado": 1,
@@ -204,7 +204,7 @@ URBANA_DADOS["npcs"] = {
       "fala_andamento": "",
       "fala_concluida": "",
       "sprite": {
-        "arquivo": "assets/npcs/npc_09/sprite.png",
+        "arquivo": "assets/npcs/npc_09/sprite.webp",
         "largura_quadro": 192,
         "altura_quadro": 192,
         "linha_parado": 1,
@@ -225,7 +225,7 @@ URBANA_DADOS["npcs"] = {
       "fala_andamento": "",
       "fala_concluida": "",
       "sprite": {
-        "arquivo": "assets/npcs/npc_10/sprite.png",
+        "arquivo": "assets/npcs/npc_10/sprite.webp",
         "largura_quadro": 192,
         "altura_quadro": 192,
         "linha_parado": 1,
