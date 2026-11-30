@@ -1,5 +1,9 @@
 # Urbana — registro de versões
 
+## 2.87 — 30/11/2026
+
+- Menu: aviso "Baixando o jogo…/Pronto" e botão "Instalar o Urbana" sem a faixa escura de fundo.
+
 ## 2.86 — 30/11/2026
 
 - **Endereço novo:** https://jogourbana.github.io/ (organização jogourbana; sem o usuário no endereço).
