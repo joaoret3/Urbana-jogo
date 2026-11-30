@@ -164,7 +164,7 @@ URBANA_DADOS["artes"] = {
     {
       "id": "arte_014",
       "titulo": "York TAG",
-      "autoria": "Bruno York",
+      "autoria": "York",
       "imagem": "assets/artes/arte_014.webp",
       "categoria": "especial",
       "autorizacao": {
@@ -190,16 +190,14 @@ URBANA_DADOS["artes"] = {
     {
       "id": "arte_016",
       "titulo": "Ret TAG",
-      "autoria": "Bruno York",
+      "autoria": "York",
       "imagem": "assets/artes/arte_016.webp",
       "categoria": "especial",
       "autorizacao": {
         "autorizado": true,
         "observacao": ""
       },
-      "status_publicacao": "publicado",
-      "preco": 999,
-      "nivel_minimo": 4
+      "status_publicacao": "publicado"
     },
     {
       "id": "arte_017",

@@ -113,8 +113,8 @@ URBANA_DADOS["npcs"] = {
       "nome": "Bruno York",
       "retrato": "assets/npcs/npc_05/retrato.webp",
       "fala_chamada": "Chega aí!",
-      "fala_inicial": "",
-      "fala_andamento": "",
+      "fala_inicial": "Encontre as letras da minha TAG e lhe dou uma recompensa exclusiva!",
+      "fala_andamento": "Lets´go!",
       "fala_concluida": "",
       "sprite": {
         "arquivo": "assets/npcs/npc_05/sprite.webp",
@@ -157,8 +157,8 @@ URBANA_DADOS["npcs"] = {
       "id": "npc_07",
       "nome": "RISKO",
       "retrato": "assets/npcs/npc_07/retrato.webp",
-      "fala_chamada": "Oi, você já encontrou algum vendedor?",
-      "fala_inicial": "Eles vendem algumas latas maneiras!",
+      "fala_chamada": "",
+      "fala_inicial": "",
       "fala_andamento": "",
       "fala_concluida": "",
       "sprite": {
@@ -266,7 +266,7 @@ URBANA_DADOS["npcs"] = {
           "memoria"
         ],
         "recompensa": {
-          "xp": 15,
+          "xp": 10,
           "moedas": 5
         }
       }

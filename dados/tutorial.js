@@ -7,28 +7,33 @@ URBANA_DADOS["tutorial"] = {
   "passos": [
     {
       "icone": "andar",
-      "titulo": "Ande pelo bairro",
+      "titulo": "Ande pelo bairro:",
       "texto": "No computador, use WASD ou as setas do teclado. No celular ou tablet, toque e arraste no lado esquerdo da tela: o joystick aparece embaixo do seu dedo."
     },
     {
       "icone": "pin",
-      "titulo": "Encontre os grafites",
-      "texto": "Os pins marcam grafites reais. Chegue perto e aperte A (ou a tecla E) para ler a ficha e fazer o quiz."
+      "titulo": "Encontre os grafites:",
+      "texto": "Os pins marcam grafites reais. Chegue perto e aperte A para ler a ficha e fazer o quiz."
     },
     {
       "icone": "estrela",
-      "titulo": "Junte moedas",
+      "titulo": "Junte moedas:",
       "texto": "Passe por cima das moedas espalhadas pelo bairro e acerte quizzes e missões para ganhar moedas e XP."
     },
     {
       "icone": "lata",
-      "titulo": "Compre latas de spray",
+      "titulo": "Compre latas de spray:",
       "texto": "Na van ao lado da escola, ou com o Vendedor Norte e o Vendedor Sul, troque moedas por latas. A lata dourada que aparece no bairro dá 20 latas de uma vez."
     },
     {
       "icone": "caderno",
-      "titulo": "Black Book e muros",
+      "titulo": "Black Book e muros:",
       "texto": "Use as latas para desbloquear artes no Black Book e pinte os muros livres do bairro."
+    },
+    {
+      "icone": "mapa",
+      "titulo": "Missões de personagens:",
+      "texto": "Encontre persoangens pelo mapa e resolva seus desafios e missões por recompensa!"
     }
   ],
   "botao": "Vamos explorar!"

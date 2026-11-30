@@ -5,8 +5,8 @@ URBANA_DADOS["loja"] = {
   "van": {
     "nome": "Van do Spray",
     "imagem": "assets/loja/van.webp",
-    "x": 5261,
-    "y": 4645,
+    "x": 5201,
+    "y": 4702,
     "largura": 300,
     "giro": -22
   },

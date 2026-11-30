@@ -142,16 +142,49 @@ URBANA_DADOS["missoes"] = {
     {
       "id": "missao_011",
       "titulo": "Caçador de tesouro",
-      "descricao": "",
+      "descricao": "Encontre pelo bairro as letras da TAG YORK. ",
       "tipo": "coletar_letras",
       "meta": 4,
       "recompensa": {
         "xp": 10,
         "arte": "arte_052",
-        "moedas": 3
+        "moedas": 15
       },
       "personagem": "npc_05",
       "letras": "YORK"
+    },
+    {
+      "id": "missao_013",
+      "titulo": "Deixe sua marca",
+      "descricao": "Pinte todos os murais disponíveis. ",
+      "tipo": "pintar_muros",
+      "meta": 94,
+      "recompensa": {
+        "xp": 100,
+        "moedas": 100
+      }
+    },
+    {
+      "id": "missao_014",
+      "titulo": "",
+      "descricao": "",
+      "tipo": "visitar_murais",
+      "meta": 1,
+      "recompensa": {
+        "xp": 5,
+        "moedas": 3
+      }
+    },
+    {
+      "id": "missao_015",
+      "titulo": "",
+      "descricao": "",
+      "tipo": "visitar_murais",
+      "meta": 1,
+      "recompensa": {
+        "xp": 5,
+        "moedas": 3
+      }
     }
   ]
 };
