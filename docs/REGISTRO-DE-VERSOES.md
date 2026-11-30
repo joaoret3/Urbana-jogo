@@ -1,5 +1,10 @@
 # Urbana — registro de versões
 
+## 2.88 — 30/11/2026
+
+- Celular (iPhone): ao girar a tela ou a barra do navegador sumir, a área do jogo podia ficar maior que a tela e cortar o
+  personagem embaixo. Agora o jogo reconfere o tamanho da tela sozinho.
+
 ## 2.87 — 30/11/2026
 
 - Menu: aviso "Baixando o jogo…/Pronto" e botão "Instalar o Urbana" sem a faixa escura de fundo.
