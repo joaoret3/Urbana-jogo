@@ -85,7 +85,8 @@ URBANA_DADOS["npcs"] = {
       "andar": {
         "ativo": true,
         "raio": 300
-      }
+      },
+      "copias": 3
     },
     {
       "id": "npc_04",
@@ -106,7 +107,8 @@ URBANA_DADOS["npcs"] = {
       "andar": {
         "ativo": true,
         "raio": 300
-      }
+      },
+      "copias": 3
     },
     {
       "id": "npc_05",
@@ -151,7 +153,8 @@ URBANA_DADOS["npcs"] = {
       },
       "presente": {
         "moldura": "moldura_03"
-      }
+      },
+      "copias": 3
     },
     {
       "id": "npc_07",
@@ -194,7 +197,8 @@ URBANA_DADOS["npcs"] = {
       "andar": {
         "ativo": true,
         "raio": 900
-      }
+      },
+      "copias": 3
     },
     {
       "id": "npc_09",
@@ -215,7 +219,8 @@ URBANA_DADOS["npcs"] = {
       "andar": {
         "ativo": true,
         "raio": 900
-      }
+      },
+      "copias": 3
     },
     {
       "id": "npc_10",
@@ -236,7 +241,8 @@ URBANA_DADOS["npcs"] = {
       "andar": {
         "ativo": true,
         "raio": 900
-      }
+      },
+      "copias": 3
     },
     {
       "id": "npc_11",
@@ -267,7 +273,7 @@ URBANA_DADOS["npcs"] = {
           "memoria"
         ],
         "recompensa": {
-          "xp": 10,
+          "xp": 15,
           "moedas": 5
         }
       }

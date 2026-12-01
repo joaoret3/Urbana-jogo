@@ -163,28 +163,6 @@ URBANA_DADOS["missoes"] = {
         "xp": 100,
         "moedas": 100
       }
-    },
-    {
-      "id": "missao_014",
-      "titulo": "",
-      "descricao": "",
-      "tipo": "visitar_murais",
-      "meta": 1,
-      "recompensa": {
-        "xp": 5,
-        "moedas": 3
-      }
-    },
-    {
-      "id": "missao_015",
-      "titulo": "",
-      "descricao": "",
-      "tipo": "visitar_murais",
-      "meta": 1,
-      "recompensa": {
-        "xp": 5,
-        "moedas": 3
-      }
     }
   ]
 };

@@ -7,37 +7,37 @@ URBANA_DADOS["creditos"] = {
     {
       "titulo": "Pesquisa de campo",
       "nomes": [
-        "EXEMPLO – Turma do 8º ano"
+        "Alunos do programa Escola Integrada junto ao monitor Bruno \"York\"."
       ]
     },
     {
       "titulo": "Fotografia",
       "nomes": [
-        "EXEMPLO – Estudantes da pesquisa"
+        "Alunos do programa Escola Integrada e o monitor João Rafael."
       ]
     },
     {
       "titulo": "Produções artísticas",
       "nomes": [
-        "EXEMPLO – Estudantes da oficina de grafite"
+        "Alunos da turma de Grafite - Escola Integrada."
       ]
     },
     {
       "titulo": "Acompanhamento pedagógico",
       "nomes": [
-        "EXEMPLO – Professor de grafite e desenho"
+        "Coordenador da escola integrada, Geraldo M. Magnani."
       ]
     },
     {
       "titulo": "Desenvolvimento",
       "nomes": [
-        "EXEMPLO – Equipe do projeto"
+        "Oficinas de Grafite e Pensamento computacional, monitores Bruno \"York\" e João Rafael."
       ]
     },
     {
-      "titulo": "Colaboração cultural",
+      "titulo": "Apoio de Produção: ",
       "nomes": [
-        "EXEMPLO – Artistas da comunidade"
+        "Projeto Escola Integrada da Escola Municipal Carolina Maria de Jesus em parceria com a direção,(Alexandra e Priscila)."
       ]
     }
   ],
