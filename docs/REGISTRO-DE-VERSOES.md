@@ -1,5 +1,10 @@
 # Urbana — registro de versões
 
+## 2.95 — 01/12/2026
+
+- **Cópia de segurança de cada versão:** cada publicação cria uma "Release" no repositório privado Urbana (aba Releases),
+  com o código-fonte completo e o jogo como foi publicado (ZIP), datada.
+
 ## 2.94 — 01/12/2026
 
 - **Privacidade e termos de uso:** no menu (link no rodapé) e nos Créditos, com abas "Privacidade" e "Termos de uso", e na
