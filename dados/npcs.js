@@ -158,7 +158,7 @@ URBANA_DADOS["npcs"] = {
       "nome": "RISKO",
       "retrato": "assets/npcs/npc_07/retrato.webp",
       "sem_interacao": true,
-      "fala_chamada": "",
+      "fala_chamada": "Compre latas e outros itens na van! ",
       "fala_inicial": "",
       "fala_andamento": "",
       "fala_concluida": "",
