@@ -1,5 +1,13 @@
 # Urbana — registro de versões
 
+## 2.91 — 01/12/2026
+
+- **Cópias de personagens que andam:** no editor (Personagens do bairro → Andar pelo bairro) há "Cópias andando pelo
+  bairro (0 a 10)". A cada abertura do jogo as cópias vão para lugares sorteados de rua/calçada, sempre longe umas das
+  outras e de quem tem o mesmo desenho (ex.: Vendedor Norte e Sul). Cópia de quem dá presente ou missão é só figurante.
+- Teste novo `npc_copias`: 5 aberturas do jogo (lugares e distâncias), 40 s de passeio e desempenho com o processador
+  4x mais lento (0, 3 e 10 cópias por personagem).
+
 ## 2.90 — 01/12/2026
 
 - Roupas da loja: novo "Retrato da moldura (meio corpo)" no editor (aba Loja). A loja continua mostrando o retrato de corpo
