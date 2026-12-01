@@ -248,7 +248,7 @@ URBANA_DADOS["npcs"] = {
       "id": "npc_11",
       "nome": "VANDALO",
       "retrato": "assets/npcs/npc_11/retrato.webp",
-      "fala_chamada": "Ei! Vem cá!",
+      "fala_chamada": "Ei! Tenho um desafio par você!",
       "fala_inicial": "",
       "fala_andamento": "",
       "fala_concluida": "",
