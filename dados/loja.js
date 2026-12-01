@@ -50,7 +50,8 @@ URBANA_DADOS["loja"] = {
       "retrato": "assets/avatares/avatar_05/roupa_loja_retrato_mwzhx0zd.webp",
       "sprite": {
         "arquivo": "assets/avatares/avatar_05/roupa_loja_sprite.webp"
-      }
+      },
+      "retrato_moldura": "assets/avatares/avatar_05/roupa_moldura_retrato_mx4lwve2.webp"
     },
     {
       "id": "roupa_02",
@@ -60,7 +61,8 @@ URBANA_DADOS["loja"] = {
       "retrato": "assets/avatares/avatar_02/roupa_loja_retrato_mwzhx5py.webp",
       "sprite": {
         "arquivo": "assets/avatares/avatar_02/roupa_loja_sprite.webp"
-      }
+      },
+      "retrato_moldura": "assets/avatares/avatar_02/roupa_moldura_retrato_mx4lx1s7.webp"
     },
     {
       "id": "roupa_03",
@@ -70,7 +72,8 @@ URBANA_DADOS["loja"] = {
       "retrato": "assets/avatares/avatar_03/roupa_loja_retrato_mwzhx7l2.webp",
       "sprite": {
         "arquivo": "assets/avatares/avatar_03/roupa_loja_sprite.webp"
-      }
+      },
+      "retrato_moldura": "assets/avatares/avatar_03/roupa_moldura_retrato_mx4lx7qu.webp"
     },
     {
       "id": "roupa_04",
@@ -80,7 +83,8 @@ URBANA_DADOS["loja"] = {
       "retrato": "assets/avatares/avatar_01/roupa_loja_retrato_mwzhx99b.webp",
       "sprite": {
         "arquivo": "assets/avatares/avatar_01/roupa_loja_sprite.webp"
-      }
+      },
+      "retrato_moldura": "assets/avatares/avatar_01/roupa_moldura_retrato_mx4lxbwc.webp"
     },
     {
       "id": "roupa_05",
@@ -90,7 +94,8 @@ URBANA_DADOS["loja"] = {
       "retrato": "assets/avatares/avatar_04/roupa_loja_retrato_mwzhxaqo.webp",
       "sprite": {
         "arquivo": "assets/avatares/avatar_04/roupa_loja_sprite.webp"
-      }
+      },
+      "retrato_moldura": "assets/avatares/avatar_04/roupa_moldura_retrato_mx4lxeo7.webp"
     },
     {
       "id": "roupa_06",
@@ -100,7 +105,8 @@ URBANA_DADOS["loja"] = {
       "retrato": "assets/avatares/avatar_06/roupa_loja_retrato_mwzhxdet.webp",
       "sprite": {
         "arquivo": "assets/avatares/avatar_06/roupa_loja_sprite.webp"
-      }
+      },
+      "retrato_moldura": "assets/avatares/avatar_06/roupa_moldura_retrato_mx4lxi68.webp"
     }
   ]
 };
