@@ -1,5 +1,14 @@
 # Urbana — registro de versões
 
+## 2.94 — 01/12/2026
+
+- **Privacidade e termos de uso:** no menu (link no rodapé) e nos Créditos, com abas "Privacidade" e "Termos de uso", e na
+  página pública https://jogourbana.github.io/privacidade.html. Texto único em `dados/privacidade.js`: resumo para os
+  alunos, dados usados (só no aparelho), sem cookies, hospedagem no GitHub Pages (registro de IP pelo GitHub), crianças e
+  adolescentes (ECA, LGPD art. 14, ECA Digital), autorizações das obras, direitos, itens sem valor real, direitos autorais.
+- Menu: botão "Som" virou "Configurações" (ícone de engrenagem).
+- Teste novo `privacidade`: telas, página pública, nenhum cookie e nenhum pedido para outros sites.
+
 ## 2.93 — 01/12/2026
 
 - Créditos técnicos: removida a linha "Programação desenvolvida com auxílio de IA".

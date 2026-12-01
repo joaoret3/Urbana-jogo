@@ -19,10 +19,15 @@ dos alunos.
 
 Os créditos completos estão no próprio jogo, em **Menu → Créditos**.
 
+## Privacidade e termos de uso
+
+O jogo não coleta dados pessoais, não usa cookies, não tem contas, chat, anúncios nem compras.
+Leia o aviso completo: https://jogourbana.github.io/privacidade.html (também em **Menu → Privacidade e termos**).
+
 ## Direitos
 
 © 2026 Escola Municipal Carolina Maria de Jesus e autores das obras. **Todos os direitos reservados** — veja
 [LICENSE](LICENSE). As artes, fotografias e textos pertencem aos seus autores e só podem ser usados para jogar.
 
 ---
-Versão 2.93. Este repositório é gerado automaticamente a cada publicação; alterações feitas aqui são apagadas.
+Versão 2.94. Este repositório é gerado automaticamente a cada publicação; alterações feitas aqui são apagadas.
