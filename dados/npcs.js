@@ -84,9 +84,9 @@ URBANA_DADOS["npcs"] = {
       },
       "andar": {
         "ativo": true,
-        "raio": 300
+        "raio": 900
       },
-      "copias": 3
+      "copias": 5
     },
     {
       "id": "npc_04",
@@ -106,9 +106,9 @@ URBANA_DADOS["npcs"] = {
       },
       "andar": {
         "ativo": true,
-        "raio": 300
+        "raio": 900
       },
-      "copias": 3
+      "copias": 5
     },
     {
       "id": "npc_05",
@@ -198,7 +198,7 @@ URBANA_DADOS["npcs"] = {
         "ativo": true,
         "raio": 900
       },
-      "copias": 3
+      "copias": 5
     },
     {
       "id": "npc_09",
@@ -220,7 +220,7 @@ URBANA_DADOS["npcs"] = {
         "ativo": true,
         "raio": 900
       },
-      "copias": 3
+      "copias": 5
     },
     {
       "id": "npc_10",
@@ -242,7 +242,7 @@ URBANA_DADOS["npcs"] = {
         "ativo": true,
         "raio": 900
       },
-      "copias": 3
+      "copias": 5
     },
     {
       "id": "npc_11",
