@@ -68,7 +68,7 @@ URBANA_DADOS["npcs"] = {
     },
     {
       "id": "npc_03",
-      "nome": "",
+      "nome": "LUIZA",
       "retrato": "assets/npcs/npc_03/retrato.webp",
       "fala_chamada": "Ei! Vem cá!",
       "fala_inicial": "",
@@ -89,7 +89,7 @@ URBANA_DADOS["npcs"] = {
     },
     {
       "id": "npc_04",
-      "nome": "",
+      "nome": "GABRIEL",
       "retrato": "assets/npcs/npc_04/retrato.webp",
       "fala_chamada": "Ei! Vem cá!",
       "fala_inicial": "",
@@ -219,7 +219,7 @@ URBANA_DADOS["npcs"] = {
     },
     {
       "id": "npc_10",
-      "nome": "NPC",
+      "nome": "CÉSAR",
       "retrato": "assets/npcs/npc_10/retrato.webp",
       "fala_chamada": "Ei! Vem cá!",
       "fala_inicial": "",
