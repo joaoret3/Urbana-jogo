@@ -1,5 +1,9 @@
 # Urbana — registro de versões
 
+## 2.93 — 01/12/2026
+
+- Créditos técnicos: removida a linha "Programação desenvolvida com auxílio de IA".
+
 ## 2.92 — 01/12/2026
 
 - Créditos técnicos (tela de Créditos e LICENSE): Phaser (MIT), fontes (OFL, sem a Inter, que só o editor usa), música e
