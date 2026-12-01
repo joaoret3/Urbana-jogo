@@ -1,5 +1,10 @@
 # Urbana — registro de versões
 
+## 2.92 — 01/12/2026
+
+- Créditos técnicos (tela de Créditos e LICENSE): Phaser (MIT), fontes (OFL, sem a Inter, que só o editor usa), música e
+  efeitos criados com auxílio de IA (Claude), ilustrações geradas com auxílio de IA (ChatGPT) e programação com auxílio de IA.
+
 ## 2.91 — 01/12/2026
 
 - **Cópias de personagens que andam:** no editor (Personagens do bairro → Andar pelo bairro) há "Cópias andando pelo

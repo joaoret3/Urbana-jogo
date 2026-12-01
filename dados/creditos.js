@@ -42,7 +42,10 @@ URBANA_DADOS["creditos"] = {
     }
   ],
   "tecnologia": [
-    "Phaser 3 (licença MIT)",
-    "Fontes Londrina Solid, Sedgwick Ave Display, Bungee e Inter (licença SIL OFL 1.1)"
+    "Motor do jogo: Phaser 3 (licença MIT)",
+    "Fontes: Londrina Solid, Sedgwick Ave Display e Bungee (licença SIL OFL 1.1)",
+    "Música e efeitos sonoros: originais, criados para o Urbana com auxílio de IA (Claude, da Anthropic)",
+    "Algumas ilustrações (mapa base, veículos e itens da loja) foram geradas com auxílio de IA (ChatGPT, da OpenAI) e editadas pela equipe",
+    "Programação desenvolvida com auxílio de IA (Claude, da Anthropic)"
   ]
 };

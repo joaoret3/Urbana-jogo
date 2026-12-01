@@ -13,8 +13,12 @@ jogar. Não é permitido baixar, copiar, reproduzir, alterar ou usar essas obras
 
 3. COMPONENTES DE TERCEIROS (licenças próprias, que continuam valendo)
 - Phaser 3 — licença MIT (Copyright Phaser Studio Inc.).
-- Fontes Londrina Solid, Sedgwick Ave Display, Bungee e Inter — SIL Open Font License 1.1
+- Fontes Londrina Solid, Sedgwick Ave Display e Bungee — SIL Open Font License 1.1
   (textos das licenças em assets/fontes/).
+
+Música e efeitos sonoros: originais, criados para o Urbana com auxílio de IA (Claude, da Anthropic).
+Algumas ilustrações (mapa base, veículos e itens da loja) foram geradas com auxílio de IA (ChatGPT, da OpenAI) e
+editadas pela equipe.
 
 4. PRIVACIDADE
 O jogo não coleta, não envia e não compartilha dados pessoais. O apelido e o progresso ficam guardados apenas no
