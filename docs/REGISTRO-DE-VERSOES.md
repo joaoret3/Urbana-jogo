@@ -1,5 +1,10 @@
 # Urbana — registro de versões
 
+## 2.90 — 01/12/2026
+
+- Roupas da loja: novo "Retrato da moldura (meio corpo)" no editor (aba Loja). A loja continua mostrando o retrato de corpo
+  inteiro; a moldura do jogador (HUD, perfil, subir de nível) usa o de meio corpo. Sem ele, usa o da loja.
+
 ## 2.89 — 30/11/2026
 
 - RISKO (ao lado da van) agora só fala: mostra o balão, mas o botão A não abre conversa com ele — não atrapalha mais
