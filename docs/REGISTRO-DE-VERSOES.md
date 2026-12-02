@@ -1,5 +1,14 @@
 # Urbana — registro de versões
 
+## 2.98 — 02/12/2026
+
+- **Rastro parado no chão:** a linha roxa não sai mais do pé do personagem. Ela fica desenhada na rua (as setas também
+  ficam paradas) e o jogador vai "comendo" o pedaço por onde passa. Se ele sair da rua para o lado, a linha não o segue;
+  se sair muito do caminho, a linha é refeita a partir da rua mais perto dele.
+- **Loja no mapa:** a Van do Spray aparece no mini-mapa e no mapa grande (selo amarelo com a van, e "Loja (van)" na
+  legenda). Tocar na van no mapa grande marca a loja: caminho até ela, anel amarelo na frente da van e o aviso
+  "Van do Spray · 196 m ✕". Ao chegar perto da van: "Você chegou à Van do Spray!".
+
 ## 2.97 — 02/12/2026
 
 - **Marcar um ponto no mapa:** no mapa grande, um toque rápido numa rua coloca um alfinete roxo. Aparece o mesmo caminho
