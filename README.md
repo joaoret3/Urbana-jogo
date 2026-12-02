@@ -30,4 +30,4 @@ Leia o aviso completo: https://jogourbana.github.io/privacidade.html (também em
 [LICENSE](LICENSE). As artes, fotografias e textos pertencem aos seus autores e só podem ser usados para jogar.
 
 ---
-Versão 2.95. Este repositório é gerado automaticamente a cada publicação; alterações feitas aqui são apagadas.
+Versão 2.96. Este repositório é gerado automaticamente a cada publicação; alterações feitas aqui são apagadas.

@@ -1,5 +1,19 @@
 # Urbana — registro de versões
 
+## 2.96 — 02/12/2026
+
+- **Caminho até a Vice Priscilla (estilo GPS):** depois de achar o gatinho, aparece no chão uma linha roxa/rosa
+  translúcida com setas brancas, pelo meio das ruas, até a personagem, com um anel amarelo nela e o aviso
+  "Leve o gatinho até Vice Priscilla · 112 m" no topo. A linha encurta conforme o jogador anda, é refeita se ele sair do
+  caminho e some quando o gatinho é entregue. Vale para qualquer missão "achar e voltar" com achado que segue o jogador.
+  Código em `src/sistemas/Rota.js` (caminho calculado na camada de colisão do mapa).
+- **Mini-mapa novo:** retangular, com zoom fixo e sempre centrado no jogador (norte para cima); o jogador é uma seta que
+  aponta para onde anda; mostra o caminho, o destino e a distância. Tocar nele (ou ⤢, ou N) abre o **mapa grande**:
+  + e − (ou roda do mouse, ou pinça com dois dedos) aproximam e afastam, arrastar move o mapa, ◎ volta para o jogador,
+  "✕ Fechar" fecha. O jogo não pausa. O "–" continua escondendo o mini-mapa.
+- Imagem do mini-mapa: `assets/mapa/minimapa.webp` (20% do mapa, mais nítida); a antiga `minimapa.jpg` foi apagada.
+- Teste novo `rota` (32 verificações, inclusive celular deitado).
+
 ## 2.95 — 01/12/2026
 
 - **Cópia de segurança de cada versão:** cada publicação cria uma "Release" no repositório privado Urbana (aba Releases),
