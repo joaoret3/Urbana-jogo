@@ -57,7 +57,7 @@ No menu, botão **Som** (ou **Menu → Configurações** durante o jogo):
 3. Ganha **XP** (sobe de nível) e **latas de spray** (moeda do jogo, sem dinheiro real).
 4. Desbloqueia artes da turma no **Black Book** e pinta os **muros livres**.
 5. Acompanha as **missões** (aba Missões no canto superior direito, ou tecla M) e o **perfil** (tecla P).
-6. Se orienta pelo **mini-mapa** (canto superior esquerdo), que acompanha o jogador: toque nele ou aperte N para abrir o mapa grande, com + e − (ou pinça) para o zoom e ◎ para voltar até o jogador. Na missão do gatinho, uma linha no chão mostra o caminho até a Vice Priscilla.
+6. Se orienta pelo **mini-mapa** (canto superior esquerdo), que acompanha o jogador: toque nele ou aperte N para abrir o mapa grande, com + e − (ou pinça) para o zoom e ◎ para voltar até o jogador. Um toque rápido numa rua do mapa grande marca um ponto, e aparece o caminho até ele. Na missão do gatinho, uma linha no chão mostra o caminho até a Vice Priscilla.
 
 As pinturas nos muros virtuais ficam só na partida de cada aluno (o jogo é offline).
 Para todos verem uma mesma pintura, ela precisa entrar numa nova versão do conteúdo.

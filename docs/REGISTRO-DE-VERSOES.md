@@ -1,5 +1,15 @@
 # Urbana — registro de versões
 
+## 2.97 — 02/12/2026
+
+- **Marcar um ponto no mapa:** no mapa grande, um toque rápido numa rua coloca um alfinete roxo. Aparece o mesmo caminho
+  da missão da Vice Priscilla (linha roxa translúcida com setas no chão e no mini-mapa) até o ponto, o alfinete em pé no
+  chão e o aviso "Ponto marcado · 17 m ✕" no topo. Arrastar o mapa não marca. Tocar em cima de casa/muro leva o ponto
+  para a rua mais perto. Some ao chegar (aviso "Você chegou ao ponto marcado!"), no ✕ do aviso ou em
+  "📍 Tirar marcação" no mapa grande. Tocar em outro lugar troca o ponto. Fica salvo na partida.
+- Levando o gatinho e com ponto marcado, os **dois caminhos aparecem juntos** (dois avisos no topo; no mini-mapa,
+  a distância de cada um).
+
 ## 2.96 — 02/12/2026
 
 - **Caminho até a Vice Priscilla (estilo GPS):** depois de achar o gatinho, aparece no chão uma linha roxa/rosa
